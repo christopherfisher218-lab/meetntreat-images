@@ -904,6 +904,19 @@
     "updated_at": "2026-12-12T23:00:35.883925"
   },
   {
+    "id": "MEMPHIS-teddy-92ec",
+    "name": "Teddy",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-56716d08-4e84-4333-b12d-8e1f82562785",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-teddy-92ec-1797116548-891311.jpg",
+    "photo_path": "partners/photos/memphis-teddy-92ec-1797116548-891311.jpg",
+    "created_at": "2026-12-12T23:02:28.804517",
+    "updated_at": "2026-12-12T23:02:28.804517"
+  },
+  {
     "id": "MEMPHIS-tigger-a697",
     "name": "Tigger",
     "species": "Dog",
