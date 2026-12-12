@@ -605,6 +605,19 @@
     "updated_at": "2026-12-12T22:59:24.409624"
   },
   {
+    "id": "MEMPHIS-celine-aed2",
+    "name": "Celine",
+    "species": "Dog",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-c2e5c5a0-10d0-4c8a-8cb0-4ba481b12983",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-celine-aed2-1797116425-1bd398.jpg",
+    "photo_path": "partners/photos/memphis-celine-aed2-1797116425-1bd398.jpg",
+    "created_at": "2026-12-12T23:00:25.621197",
+    "updated_at": "2026-12-12T23:00:25.621197"
+  },
+  {
     "id": "MEMPHIS-fanny-7cac",
     "name": "Fanny",
     "species": "Dog",
