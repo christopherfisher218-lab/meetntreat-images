@@ -761,6 +761,19 @@
     "updated_at": "2026-12-12T22:57:31.812899"
   },
   {
+    "id": "MEMPHIS-psylocke-eb68",
+    "name": "Psylocke",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-77582502-de94-42a9-b99f-45126d552e7c",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-psylocke-eb68-1797116497-f4d1a9.jpg",
+    "photo_path": "partners/photos/memphis-psylocke-eb68-1797116497-f4d1a9.jpg",
+    "created_at": "2026-12-12T23:01:37.363325",
+    "updated_at": "2026-12-12T23:01:37.363325"
+  },
+  {
     "id": "MEMPHIS-rakka-d5ff",
     "name": "Rakka",
     "species": "Dog",
