@@ -579,6 +579,19 @@
     "updated_at": "2026-12-12T22:59:04.402215"
   },
   {
+    "id": "MEMPHIS-butterscotch-07d9",
+    "name": "Butterscotch",
+    "species": "Dog",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-1fc9f208-84df-4774-bb56-2f84ba7fcbf7",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-butterscotch-07d9-1797116364-785638.jpg",
+    "photo_path": "partners/photos/memphis-butterscotch-07d9-1797116364-785638.jpg",
+    "created_at": "2026-12-12T22:59:24.409624",
+    "updated_at": "2026-12-12T22:59:24.409624"
+  },
+  {
     "id": "MEMPHIS-fanny-7cac",
     "name": "Fanny",
     "species": "Dog",
