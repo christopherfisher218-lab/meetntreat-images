@@ -644,6 +644,19 @@
     "updated_at": "2026-12-12T23:01:06.598851"
   },
   {
+    "id": "MEMPHIS-daphne-bb1f",
+    "name": "Daphne",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-30810325-eb93-4526-a466-846e870e58ca",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-daphne-bb1f-1797116527-d671ef.jpg",
+    "photo_path": "partners/photos/memphis-daphne-bb1f-1797116527-d671ef.jpg",
+    "created_at": "2026-12-12T23:02:08.157390",
+    "updated_at": "2026-12-12T23:02:08.157390"
+  },
+  {
     "id": "MEMPHIS-fanny-7cac",
     "name": "Fanny",
     "species": "Dog",
