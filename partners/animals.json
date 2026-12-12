@@ -605,6 +605,19 @@
     "updated_at": "2026-12-12T22:57:31.812899"
   },
   {
+    "id": "MEMPHIS-rakka-d5ff",
+    "name": "Rakka",
+    "species": "Dog",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-29b342a6-1be6-490d-bd72-4a57b46182df",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-rakka-d5ff-1797116302-d6b193.jpg",
+    "photo_path": "partners/photos/memphis-rakka-d5ff-1797116302-d6b193.jpg",
+    "created_at": "2026-12-12T22:58:22.942499",
+    "updated_at": "2026-12-12T22:58:22.942499"
+  },
+  {
     "id": "MEMPHIS-ruth-5782",
     "name": "Ruth",
     "species": "Dog",
