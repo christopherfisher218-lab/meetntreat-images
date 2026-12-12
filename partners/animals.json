@@ -566,6 +566,19 @@
     "updated_at": "2026-12-12T22:57:52.198802"
   },
   {
+    "id": "MEMPHIS-fanny-7cac",
+    "name": "Fanny",
+    "species": "Dog",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-613f616b-1a3b-48b6-afe3-66b948210dc0",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-fanny-7cac-1797116292-b95c2b.jpg",
+    "photo_path": "partners/photos/memphis-fanny-7cac-1797116292-b95c2b.jpg",
+    "created_at": "2026-12-12T22:58:12.637312",
+    "updated_at": "2026-12-12T22:58:12.637312"
+  },
+  {
     "id": "MEMPHIS-lily-aa6a",
     "name": "Lily",
     "species": "Dog",
