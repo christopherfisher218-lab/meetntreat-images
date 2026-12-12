@@ -657,6 +657,19 @@
     "updated_at": "2026-12-12T22:58:12.637312"
   },
   {
+    "id": "MEMPHIS-gravy-ffd5",
+    "name": "Gravy",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-e895ae1b-aa2a-4b16-95d3-91d92129aa00",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-gravy-ffd5-1797116507-ba7b62.jpg",
+    "photo_path": "partners/photos/memphis-gravy-ffd5-1797116507-ba7b62.jpg",
+    "created_at": "2026-12-12T23:01:47.750095",
+    "updated_at": "2026-12-12T23:01:47.750095"
+  },
+  {
     "id": "MEMPHIS-ian-4b8b",
     "name": "Ian",
     "species": "Dog",
