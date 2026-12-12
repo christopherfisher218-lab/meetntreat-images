@@ -605,6 +605,19 @@
     "updated_at": "2026-12-12T22:59:04.402215"
   },
   {
+    "id": "MEMPHIS-bug-dfba",
+    "name": "Bug",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-89649f00-6637-4cc6-a6c0-182a4a2cb6ca",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-bug-dfba-1797116558-cc98ce.jpg",
+    "photo_path": "partners/photos/memphis-bug-dfba-1797116558-cc98ce.jpg",
+    "created_at": "2026-12-12T23:02:39.109184",
+    "updated_at": "2026-12-12T23:02:39.109184"
+  },
+  {
     "id": "MEMPHIS-butterscotch-07d9",
     "name": "Butterscotch",
     "species": "Dog",
