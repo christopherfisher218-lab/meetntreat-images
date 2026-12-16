@@ -761,6 +761,19 @@
     "updated_at": "2026-12-12T22:58:53.880731"
   },
   {
+    "id": "MEMPHIS-nala-d08d",
+    "name": "Nala",
+    "species": "Cat",
+    "shelter_name": "Memphis Street Animal Rescue",
+    "profile_url": "https://oklahomapaws.com/",
+    "internal_id": "PF-9c1acbe9-9156-483e-8cca-7ca98f1059fd",
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/memphis-nala-d08d-1797387458-3f0c51.jpg",
+    "photo_path": "partners/photos/memphis-nala-d08d-1797387458-3f0c51.jpg",
+    "created_at": "2026-12-16T02:17:38.480765",
+    "updated_at": "2026-12-16T02:17:38.480765"
+  },
+  {
     "id": "MEMPHIS-nellie-bc59",
     "name": "Nellie",
     "species": "Dog",
