@@ -515,10 +515,10 @@
     "species": "Cat",
     "shelter_name": "Em's Cozy Coop",
     "profile_url": "https://www.facebook.com/people/Ems-Cozy-Coop/61587419541312/",
-    "breed": "",
+    "breed": "Domestic Shorthair",
     "sex": "Male",
     "age_category": "",
-    "color": "",
+    "color": "Gray",
     "energy_level": "",
     "description": "",
     "good_with_kids": "",
@@ -537,7 +537,7 @@
     "photo_url": "https://images.meetntreat.org/partners/photos/emscozycoo-sterling-7dda-1792343259-a14c23.jpg",
     "photo_path": "partners/photos/emscozycoo-sterling-7dda-1792343259-a14c23.jpg",
     "created_at": "2026-10-07T19:00:08.082515",
-    "updated_at": "2026-10-18T17:07:39.100346"
+    "updated_at": "2026-12-17T18:48:10.504166"
   },
   {
     "id": "MEMPHIS-adele-f09d",
