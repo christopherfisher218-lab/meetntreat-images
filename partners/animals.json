@@ -98,7 +98,7 @@
     "breed": "",
     "sex": "",
     "age_category": "",
-    "color": "",
+    "color": "Cream",
     "energy_level": "",
     "description": "",
     "good_with_kids": "",
@@ -117,7 +117,7 @@
     "photo_url": "https://images.meetntreat.org/partners/photos/barc-pappy-5b9d-1795229390-d5d2b1.jpg",
     "photo_path": "partners/photos/barc-pappy-5b9d-1795229390-d5d2b1.jpg",
     "created_at": "2026-11-21T02:49:50.328633",
-    "updated_at": "2026-11-21T02:49:50.328633"
+    "updated_at": "2026-12-17T18:48:00.435854"
   },
   {
     "id": "BARC-peanut-1bea",
