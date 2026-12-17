@@ -128,7 +128,7 @@
     "breed": "",
     "sex": "",
     "age_category": "",
-    "color": "",
+    "color": "Tan",
     "energy_level": "",
     "description": "",
     "good_with_kids": "",
@@ -147,7 +147,7 @@
     "photo_url": "https://images.meetntreat.org/partners/photos/barc-peanut-1bea-1795229409-5fa85b.jpg",
     "photo_path": "partners/photos/barc-peanut-1bea-1795229409-5fa85b.jpg",
     "created_at": "2026-11-21T02:50:09.836068",
-    "updated_at": "2026-11-21T02:50:09.836068"
+    "updated_at": "2026-12-17T18:48:03.515512"
   },
   {
     "id": "CATSTEAM-croissant-6d46",
