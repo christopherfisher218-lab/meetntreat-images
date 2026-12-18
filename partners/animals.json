@@ -540,6 +540,26 @@
     "updated_at": "2026-12-17T18:48:10.504166"
   },
   {
+    "id": "HST-chucky-cf3f",
+    "name": "Chucky",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/chucky-hst-a-271772",
+    "breed": "Catahoula Leopard Dog/Mix",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Fawn/Brown / Merle",
+    "description": "Hey there — I'm Chucky, a 9-month-old Catahoula Leopard Dog mix with a striking fawn and brown merle coat! I'm already neutered and ready to grow into my forever home. I'm a gentle soul with a shy side, but once I warm up to you, my affectionate and friendly nature really shines through. Come meet me and let's see if we're a perfect match — I promise to be worth every bit of love you give me! 💕",
+    "internal_id": "HST-A-271772",
+    "weight_lbs": 33,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-chucky-cf3f-1797605896-bed927.jpg",
+    "photo_path": "partners/photos/hst-chucky-cf3f-1797605896-bed927.jpg",
+    "created_at": "2026-12-18T14:58:17.190741",
+    "updated_at": "2026-12-18T14:58:17.190741"
+  },
+  {
     "id": "MEMPHIS-adele-f09d",
     "name": "Adele",
     "species": "Dog",
