@@ -620,6 +620,27 @@
     "updated_at": "2026-12-18T14:59:00.872947"
   },
   {
+    "id": "HST-tulsa-a9d8",
+    "name": "Tulsa",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/tulsa-hst-a-271856",
+    "breed": "Terrier, Bull/Mixed Breed (Medium)",
+    "sex": "Female",
+    "age_category": "Young",
+    "color": "Brown/White",
+    "description": "Hi there — I'm Tulsa, a 1-year-old brown and white Bull Terrier mix, and I'm ready to bring some serious cuddles to your home! 🐾 I'm a smart girl who's still growing into my 38-pound frame, and I've got a gentle spirit that just wants to be close to you. Come meet me and let's see if we're a perfect match! ❤️",
+    "internal_id": "HST-A-271856",
+    "age_years": 1,
+    "weight_lbs": 41,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-tulsa-a9d8-1797605954-be4d3a.jpg",
+    "photo_path": "partners/photos/hst-tulsa-a9d8-1797605954-be4d3a.jpg",
+    "created_at": "2026-12-18T14:59:14.870433",
+    "updated_at": "2026-12-18T14:59:14.870433"
+  },
+  {
     "id": "MEMPHIS-adele-f09d",
     "name": "Adele",
     "species": "Dog",
