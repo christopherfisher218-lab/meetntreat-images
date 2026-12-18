@@ -723,6 +723,26 @@
     "updated_at": "2026-12-18T15:00:24.316043"
   },
   {
+    "id": "HST-miles-786c",
+    "name": "Miles",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/miles-hst-a-272043",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Young",
+    "color": "Black/White / Tabby",
+    "internal_id": "HST-A-272043",
+    "age_years": 1,
+    "weight_lbs": 8,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-miles-786c-1797606110-51e8cc.jpg",
+    "photo_path": "partners/photos/hst-miles-786c-1797606110-51e8cc.jpg",
+    "created_at": "2026-12-18T15:01:50.640142",
+    "updated_at": "2026-12-18T15:01:50.640142"
+  },
+  {
     "id": "HST-momma-grace-859f",
     "name": "Momma Grace",
     "species": "Dog",
