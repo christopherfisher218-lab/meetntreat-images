@@ -560,6 +560,26 @@
     "updated_at": "2026-12-18T14:58:17.190741"
   },
   {
+    "id": "HST-huckleberry-744a",
+    "name": "Huckleberry",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/huckleberry-hst-a-271494",
+    "breed": "Coonhound, Treeing Walker/Mixed Breed (Large)",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Brindle/White",
+    "description": "Hey, I'm Huckleberry — a 9-month-old Treeing Walker Coonhound mix with a striking brindle and white coat! 🐕 I'm already neutered and ready to bring some adventure and fun into your home. At nearly 40 pounds, I've got plenty of growing and exploring left to do, and I'm looking for a family ready to match my energy and enthusiasm. Come meet this goofy pup and let's start an amazing adventure together! 🐾",
+    "internal_id": "HST-A-271494",
+    "weight_lbs": 38.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-huckleberry-744a-1797605924-68179e.jpg",
+    "photo_path": "partners/photos/hst-huckleberry-744a-1797605924-68179e.jpg",
+    "created_at": "2026-12-18T14:58:44.733330",
+    "updated_at": "2026-12-18T14:58:44.733330"
+  },
+  {
     "id": "HST-manny-4bcf",
     "name": "Manny",
     "species": "Dog",
