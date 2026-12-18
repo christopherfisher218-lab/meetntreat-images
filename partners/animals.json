@@ -743,6 +743,25 @@
     "updated_at": "2026-12-18T14:59:00.872947"
   },
   {
+    "id": "HST-sista-hughes-f865",
+    "name": "Sista Hughes",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/sista-hughes-hst-a-272033",
+    "breed": "Domestic Shorthair",
+    "sex": "Female",
+    "age_category": "Baby",
+    "color": "Brown/White / Tabby",
+    "internal_id": "HST-A-272033",
+    "weight_lbs": 5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-sista-hughes-f865-1797606052-5738dd.jpg",
+    "photo_path": "partners/photos/hst-sista-hughes-f865-1797606052-5738dd.jpg",
+    "created_at": "2026-12-18T15:00:52.790124",
+    "updated_at": "2026-12-18T15:00:52.790124"
+  },
+  {
     "id": "HST-tulsa-a9d8",
     "name": "Tulsa",
     "species": "Dog",
