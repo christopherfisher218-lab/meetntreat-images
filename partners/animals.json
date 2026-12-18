@@ -600,6 +600,26 @@
     "updated_at": "2026-12-18T14:58:30.947058"
   },
   {
+    "id": "HST-roxy-b9b2",
+    "name": "Roxy",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/roxy-hst-a-271855",
+    "breed": "Boxer/Mixed Breed (Medium)",
+    "sex": "Female",
+    "age_category": "Baby",
+    "color": "Black/White",
+    "description": "I'm Roxy, an adventurous 10-month-old Boxer mix with a striking black and white coat and boundless energy! 🐾 At 38 pounds, I'm still growing into my paws, and I'm ready to explore the world with you — whether that's hiking trails, playing fetch, or just soaking up all the fun life has to offer. I'm friendly and playful with everyone I meet, and I'm eager to learn and grow alongside my new family. 😊 I'm looking for an active home where we can have adventures together every single day! Come meet me and let's see if we're a perfect match. 🎉",
+    "internal_id": "HST-A-271855",
+    "weight_lbs": 43,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-roxy-b9b2-1797605940-92c655.jpg",
+    "photo_path": "partners/photos/hst-roxy-b9b2-1797605940-92c655.jpg",
+    "created_at": "2026-12-18T14:59:00.872947",
+    "updated_at": "2026-12-18T14:59:00.872947"
+  },
+  {
     "id": "MEMPHIS-adele-f09d",
     "name": "Adele",
     "species": "Dog",
