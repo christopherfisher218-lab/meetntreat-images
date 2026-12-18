@@ -540,6 +540,27 @@
     "updated_at": "2026-12-17T18:48:10.504166"
   },
   {
+    "id": "HST-beauty-fe13",
+    "name": "Beauty",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/beauty-hst-a-271858",
+    "breed": "Boxer/Mixed Breed (Medium)",
+    "sex": "Female",
+    "age_category": "Young",
+    "color": "White",
+    "description": "Hi there! I'm Beauty, a spunky 1-year-old white pit bull terrier mix with endless energy and a heart full of adventure! 🐾 At 36 pounds, I'm the perfect size for an active lifestyle, and I'm ready to bring playful fun to your home. I promise you'll never have a dull moment with me by your side! 💕 Come meet me and let's start our next great adventure together! 🎉",
+    "internal_id": "HST-A-271858",
+    "age_years": 1,
+    "weight_lbs": 34,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-beauty-fe13-1797605968-17fb14.jpg",
+    "photo_path": "partners/photos/hst-beauty-fe13-1797605968-17fb14.jpg",
+    "created_at": "2026-12-18T14:59:28.648456",
+    "updated_at": "2026-12-18T14:59:28.648456"
+  },
+  {
     "id": "HST-chucky-cf3f",
     "name": "Chucky",
     "species": "Dog",
