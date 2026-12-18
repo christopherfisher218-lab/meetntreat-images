@@ -762,6 +762,25 @@
     "updated_at": "2026-12-18T15:00:52.790124"
   },
   {
+    "id": "HST-solstice-822e",
+    "name": "Solstice",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/solstice-hst-a-272038",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Black/Brown / Tabby",
+    "internal_id": "HST-A-272038",
+    "weight_lbs": 6.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-solstice-822e-1797606066-c84f0d.jpg",
+    "photo_path": "partners/photos/hst-solstice-822e-1797606066-c84f0d.jpg",
+    "created_at": "2026-12-18T15:01:07.333916",
+    "updated_at": "2026-12-18T15:01:07.333916"
+  },
+  {
     "id": "HST-tulsa-a9d8",
     "name": "Tulsa",
     "species": "Dog",
