@@ -662,6 +662,26 @@
     "updated_at": "2026-12-18T14:58:30.947058"
   },
   {
+    "id": "HST-momma-grace-859f",
+    "name": "Momma Grace",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/momma-grace-hst-a-271993",
+    "breed": "Shepherd, German/Mixed Breed (Large)",
+    "sex": "Female",
+    "age_category": "Young",
+    "color": "Black/Tan",
+    "internal_id": "HST-A-271993",
+    "age_years": 2,
+    "weight_lbs": 84,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-momma-grace-859f-1797606009-53994a.jpg",
+    "photo_path": "partners/photos/hst-momma-grace-859f-1797606009-53994a.jpg",
+    "created_at": "2026-12-18T15:00:10.479216",
+    "updated_at": "2026-12-18T15:00:10.479216"
+  },
+  {
     "id": "HST-roxy-b9b2",
     "name": "Roxy",
     "species": "Dog",
