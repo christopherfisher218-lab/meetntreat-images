@@ -602,6 +602,26 @@
     "updated_at": "2026-12-18T14:59:42.457929"
   },
   {
+    "id": "HST-harley-ad81",
+    "name": "Harley",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/harley-hst-a-272040",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Adult",
+    "color": "Orange/White",
+    "internal_id": "HST-A-272040",
+    "age_years": 5,
+    "weight_lbs": 9.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-harley-ad81-1797606096-ef350c.jpg",
+    "photo_path": "partners/photos/hst-harley-ad81-1797606096-ef350c.jpg",
+    "created_at": "2026-12-18T15:01:36.566115",
+    "updated_at": "2026-12-18T15:01:36.566115"
+  },
+  {
     "id": "HST-huckleberry-744a",
     "name": "Huckleberry",
     "species": "Dog",
