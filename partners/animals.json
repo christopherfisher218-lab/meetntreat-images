@@ -581,6 +581,27 @@
     "updated_at": "2026-12-18T14:58:17.190741"
   },
   {
+    "id": "HST-feta-ec89",
+    "name": "Feta",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/feta-hst-a-271886",
+    "breed": "Terrier, American Pit Bull",
+    "sex": "Male",
+    "age_category": "Young",
+    "color": "White/Brown",
+    "description": "Hi, I'm Feta, a 1-year-old American Pit Bull Terrier with a striking white and brown coat! 🐕 I'm already neutered and weigh about 48 pounds, so I'm a solid, sturdy guy who's ready for his forever home. I'm affectionate and gentle at heart, and I'd love nothing more than to shower you with loyalty and cuddles. Come meet me and let's start our adventure together! ❤️",
+    "internal_id": "HST-A-271886",
+    "age_years": 1,
+    "weight_lbs": 47,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-feta-ec89-1797605982-3b452b.jpg",
+    "photo_path": "partners/photos/hst-feta-ec89-1797605982-3b452b.jpg",
+    "created_at": "2026-12-18T14:59:42.457929",
+    "updated_at": "2026-12-18T14:59:42.457929"
+  },
+  {
     "id": "HST-huckleberry-744a",
     "name": "Huckleberry",
     "species": "Dog",
