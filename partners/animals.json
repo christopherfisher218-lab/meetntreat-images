@@ -662,6 +662,26 @@
     "updated_at": "2026-12-18T14:58:30.947058"
   },
   {
+    "id": "HST-merlin-3a2e",
+    "name": "Merlin",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/merlin-hst-a-272009",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Senior",
+    "color": "Grey/White",
+    "internal_id": "HST-A-272009",
+    "age_years": 8,
+    "weight_lbs": 10,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-merlin-3a2e-1797606023-f11579.jpg",
+    "photo_path": "partners/photos/hst-merlin-3a2e-1797606023-f11579.jpg",
+    "created_at": "2026-12-18T15:00:24.316043",
+    "updated_at": "2026-12-18T15:00:24.316043"
+  },
+  {
     "id": "HST-momma-grace-859f",
     "name": "Momma Grace",
     "species": "Dog",
