@@ -622,6 +622,26 @@
     "updated_at": "2026-12-18T14:58:44.733330"
   },
   {
+    "id": "HST-jimmy-e1e0",
+    "name": "Jimmy",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/jimmy-hst-a-271987",
+    "breed": "Hound/Mixed Breed (Medium)",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Black/Tan",
+    "description": "Hi, I'm Jimmy! I'm a 9-month old Hound mix with a striking black and tan coat. At 31 pounds, I'm finishing growing into my paws, and I'm ready to explore the world with you! I am a playful pup who loves tugging on toys, going for walks, and engaging with my favorite people. I'm looking for a household where I can grow and learn with the people I love most. Come meet me and let's see if we're a good fit!",
+    "internal_id": "HST-A-271987",
+    "weight_lbs": 31,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-jimmy-e1e0-1797605996-55ab79.jpg",
+    "photo_path": "partners/photos/hst-jimmy-e1e0-1797605996-55ab79.jpg",
+    "created_at": "2026-12-18T14:59:56.423430",
+    "updated_at": "2026-12-18T14:59:56.423430"
+  },
+  {
     "id": "HST-manny-4bcf",
     "name": "Manny",
     "species": "Dog",
