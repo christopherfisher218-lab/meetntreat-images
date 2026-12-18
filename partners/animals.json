@@ -642,6 +642,27 @@
     "updated_at": "2026-12-18T14:59:56.423430"
   },
   {
+    "id": "HST-leo-5e9e",
+    "name": "Leo",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/leo-hst-a-272032",
+    "breed": "American Shorthair",
+    "sex": "Male",
+    "age_category": "Young",
+    "color": "Brown / Tabby",
+    "description": "Leo is a two year old tabby who is affectionate and active. He loves to play but can be temperamental. he loves his head and neck being pet, but only likes being picked up on his terms.",
+    "internal_id": "HST-A-272032",
+    "age_years": 2,
+    "weight_lbs": 16,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-leo-5e9e-1797606037-92c6ef.jpg",
+    "photo_path": "partners/photos/hst-leo-5e9e-1797606037-92c6ef.jpg",
+    "created_at": "2026-12-18T15:00:38.370451",
+    "updated_at": "2026-12-18T15:00:38.370451"
+  },
+  {
     "id": "HST-manny-4bcf",
     "name": "Manny",
     "species": "Dog",
