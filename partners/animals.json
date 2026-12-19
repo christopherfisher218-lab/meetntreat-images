@@ -782,6 +782,26 @@
     "updated_at": "2026-12-18T15:01:22.370380"
   },
   {
+    "id": "HST-onyx-10f1",
+    "name": "Onyx",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/onyx-hst-a-272047",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Young",
+    "color": "Black",
+    "internal_id": "HST-A-272047",
+    "age_years": 1,
+    "weight_lbs": 8,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-onyx-10f1-1797649776-44e0a6.jpg",
+    "photo_path": "partners/photos/hst-onyx-10f1-1797649776-44e0a6.jpg",
+    "created_at": "2026-12-19T03:09:38.312470",
+    "updated_at": "2026-12-19T03:09:38.312470"
+  },
+  {
     "id": "HST-roxy-b9b2",
     "name": "Roxy",
     "species": "Dog",
