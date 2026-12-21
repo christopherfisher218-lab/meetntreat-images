@@ -1,0 +1,397 @@
+{
+  "site": "snipit-tnr",
+  "title": "Snipit TNR website",
+  "shelter_name": "SnipIt TNR",
+  "page_url": "https://meetntreat.org/snipit.html",
+  "sections": [
+    {
+      "label": "Top of the page",
+      "fields": [
+        {
+          "key": "hero_line1",
+          "label": "Headline, line 1",
+          "type": "text",
+          "max": 20
+        },
+        {
+          "key": "hero_line2",
+          "label": "Headline, line 2",
+          "type": "text",
+          "max": 20
+        },
+        {
+          "key": "hero_line3",
+          "label": "Headline, line 3 (shows in red)",
+          "type": "text",
+          "max": 24
+        },
+        {
+          "key": "hero_text",
+          "label": "Intro under the headline",
+          "type": "textarea",
+          "max": 400
+        }
+      ]
+    },
+    {
+      "label": "Quick facts",
+      "help": "The row of boxes near the top.",
+      "fields": [
+        {
+          "key": "fact_status",
+          "label": "Status",
+          "type": "text",
+          "max": 40
+        },
+        {
+          "key": "fact_based",
+          "label": "Based in",
+          "type": "text",
+          "max": 40
+        },
+        {
+          "key": "fact_area",
+          "label": "Service area",
+          "type": "text",
+          "max": 160,
+          "help": "The towns you cover."
+        },
+        {
+          "key": "fact_area_note",
+          "label": "Small line under the service area",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "cats_by_year",
+          "label": "Cats fixed by year",
+          "type": "list",
+          "max_items": 30,
+          "add_label": "+ Add a year",
+          "help": "The newest year shows big on the site, with older years under it. Add a new year each January. Leave the number blank if you're still counting.",
+          "item": [
+            {
+              "key": "year",
+              "label": "Year",
+              "type": "number"
+            },
+            {
+              "key": "count",
+              "label": "Cats fixed",
+              "type": "number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "How it works",
+      "help": "The big T, N and R buttons stay the same.",
+      "fields": [
+        {
+          "key": "how_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 40
+        },
+        {
+          "key": "how_intro",
+          "label": "Line under the heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "step1_title",
+          "label": "T step: title",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "step1_text",
+          "label": "T step: text",
+          "type": "textarea",
+          "max": 300
+        },
+        {
+          "key": "step2_title",
+          "label": "N step: title",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "step2_text",
+          "label": "N step: text",
+          "type": "textarea",
+          "max": 300
+        },
+        {
+          "key": "step3_title",
+          "label": "R step: title",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "step3_text",
+          "label": "R step: text",
+          "type": "textarea",
+          "max": 300
+        }
+      ]
+    },
+    {
+      "label": "Colony log",
+      "fields": [
+        {
+          "key": "colony_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 60
+        },
+        {
+          "key": "colony_text",
+          "label": "Text under the heading",
+          "type": "textarea",
+          "max": 300
+        },
+        {
+          "key": "colonies",
+          "label": "Towns",
+          "type": "list",
+          "max_items": 40,
+          "add_label": "+ Add a town",
+          "help": "One row per town. Never put street names here. The progress bars and the total row work themselves out.",
+          "item": [
+            {
+              "key": "town",
+              "label": "Town",
+              "type": "text",
+              "max": 40
+            },
+            {
+              "key": "cats",
+              "label": "Cats counted",
+              "type": "number"
+            },
+            {
+              "key": "fixed",
+              "label": "Fixed",
+              "type": "number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Adoptable cats",
+      "help": "The cats themselves come from your Animals list in Finder.",
+      "fields": [
+        {
+          "key": "adopt_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 60
+        },
+        {
+          "key": "adopt_text",
+          "label": "Text under the heading",
+          "type": "textarea",
+          "max": 300
+        }
+      ]
+    },
+    {
+      "label": "Kitten care",
+      "fields": [
+        {
+          "key": "kitten_title1",
+          "label": "Heading, first part",
+          "type": "text",
+          "max": 40
+        },
+        {
+          "key": "kitten_title2",
+          "label": "Heading, second part (shows in gold)",
+          "type": "text",
+          "max": 40
+        },
+        {
+          "key": "kitten_text",
+          "label": "Line under the heading",
+          "type": "textarea",
+          "max": 200
+        },
+        {
+          "key": "kitten1_label",
+          "label": "Left card: small label",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "kitten1_title",
+          "label": "Left card: title",
+          "type": "text",
+          "max": 50
+        },
+        {
+          "key": "kitten1_text",
+          "label": "Left card: text",
+          "type": "textarea",
+          "max": 300
+        },
+        {
+          "key": "kitten2_label",
+          "label": "Right card: small label",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "kitten2_title",
+          "label": "Right card: title",
+          "type": "text",
+          "max": 50
+        },
+        {
+          "key": "kitten2_text",
+          "label": "Right card: text",
+          "type": "textarea",
+          "max": 300
+        },
+        {
+          "key": "kitten_button",
+          "label": "Button text",
+          "type": "text",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "label": "Chip in",
+      "help": "The Venmo, Cash App and Amazon links stay the same.",
+      "fields": [
+        {
+          "key": "give_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "give_text",
+          "label": "Text under the heading",
+          "type": "textarea",
+          "max": 200
+        }
+      ]
+    },
+    {
+      "label": "Questions",
+      "fields": [
+        {
+          "key": "faq_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 30
+        },
+        {
+          "key": "faq_text",
+          "label": "Text under the heading",
+          "type": "textarea",
+          "max": 200
+        },
+        {
+          "key": "eartip_q",
+          "label": "Ear-tip question",
+          "type": "text",
+          "max": 100,
+          "help": "This one always shows the ear-tip drawing."
+        },
+        {
+          "key": "eartip_a",
+          "label": "Ear-tip answer",
+          "type": "textarea",
+          "max": 600
+        },
+        {
+          "key": "faqs",
+          "label": "More questions",
+          "type": "list",
+          "max_items": 12,
+          "add_label": "+ Add a question",
+          "help": "A question with no answer stays hidden on the site.",
+          "item": [
+            {
+              "key": "q",
+              "label": "Question",
+              "type": "text",
+              "max": 120
+            },
+            {
+              "key": "a",
+              "label": "Answer",
+              "type": "textarea",
+              "max": 800
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "content": {
+    "hero_line1": "Fixed.",
+    "hero_line2": "Vaccinated.",
+    "hero_line3": "Home again.",
+    "hero_text": "Snipit TNR humanely traps community cats around Alex, Oklahoma, gets them spayed or neutered, and returns them to the spot they already call home. Fewer litters, healthier colonies.",
+    "fact_status": "501(c)(3) nonprofit",
+    "fact_based": "Alex, Oklahoma",
+    "fact_area": "Alex, Lindsay, Chickasha, Ninnekah, Erin Springs, Maysville and Dibble",
+    "fact_area_note": "Growing as grants come in.",
+    "cats_by_year": [
+      {
+        "year": 2026,
+        "count": null
+      }
+    ],
+    "how_title": "How it works",
+    "how_intro": "Tap a step.",
+    "step1_title": "Trap",
+    "step1_text": "Humane box traps, good bait, and someone checking on them. No cat sits in a trap longer than it has to.",
+    "step2_title": "Neuter",
+    "step2_text": "A vet spays or neuters, gives vaccines, and tips the left ear while the cat is asleep. That flat-topped ear tells everyone this one's already done.",
+    "step3_title": "Return",
+    "step3_text": "Once they've recovered, they go back to the exact spot they came from. Their caretakers keep feeding them. They just stop having kittens.",
+    "colony_title": "We keep count, and we share it.",
+    "colony_text": "Every town we're working in, how many cats we've counted there, and how many are fixed so far. We only list towns, never streets, to keep the colonies safe.",
+    "colonies": [],
+    "adopt_title": "Some of them would rather have a couch.",
+    "adopt_text": "Friendly cats and kittens don't go back outside. They wait here for a home instead. Flip a card to meet them.",
+    "kitten_title1": "Tiny or sick kittens?",
+    "kitten_title2": "Call us first.",
+    "kitten_text": "Kittens are where we do some of our hardest work.",
+    "kitten1_label": "Neonatal care",
+    "kitten1_title": "Newborns without a mom",
+    "kitten1_text": "Kittens too young to eat on their own need feeding around the clock. We're set up to do neonatal care.",
+    "kitten2_label": "Panleukopenia",
+    "kitten2_title": "Good odds if it's caught early",
+    "kitten2_text": "Panleuk is serious and spreads fast, but we have a high success rate with kittens when it's caught in time. Time matters, so reach out fast.",
+    "kitten_button": "Message us about a kitten",
+    "give_title": "Chip in",
+    "give_text": "Surgeries, vaccines, traps, food and gas. Pick an amount, then tap Venmo or Cash App.",
+    "faq_title": "Got cats?",
+    "faq_text": "Feeding a colony, or just keep seeing the same cats? Tell us where and about how many.",
+    "eartip_q": "I saw a cat with a clipped ear. Is it hurt?",
+    "eartip_a": "No. That's an ear tip, done by a vet while the cat was under anesthesia. The top of the left ear is cut straight across, like the drawing. It means the cat has been fixed and vaccinated, so it doesn't need to be trapped again.",
+    "faqs": [
+      {
+        "q": "Why not just take the cats somewhere else?",
+        "a": "When cats get removed, new unfixed cats tend to move into the same spot and start the cycle over. A fixed colony stays put and shrinks over time."
+      },
+      {
+        "q": "My own cat needs to be fixed. Can you help?",
+        "a": ""
+      },
+      {
+        "q": "Can I volunteer or borrow a trap?",
+        "a": ""
+      }
+    ]
+  }
+}
