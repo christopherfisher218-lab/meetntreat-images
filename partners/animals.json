@@ -885,7 +885,7 @@
     "name": "Tulsa",
     "species": "Dog",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/tulsa-hst-a-271856",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Terrier, Bull/Mixed Breed (Medium)",
     "sex": "Female",
     "age_category": "Young",
@@ -895,11 +895,12 @@
     "age_years": 1,
     "weight_lbs": 41,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-tulsa-a9d8-1797605954-be4d3a.jpg",
     "photo_path": "partners/photos/hst-tulsa-a9d8-1797605954-be4d3a.jpg",
     "created_at": "2026-12-18T14:59:14.870433",
-    "updated_at": "2026-12-18T14:59:14.870433"
+    "updated_at": "2026-12-21T17:35:31.618045",
+    "adopted_date": "2026-12-21T17:35:31.618045"
   },
   {
     "id": "MEMPHIS-adele-f09d",
