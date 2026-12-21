@@ -347,7 +347,7 @@
     "cats_by_year": [
       {
         "year": 2026,
-        "count": null
+        "count": 73
       }
     ],
     "how_title": "How it works",
@@ -386,12 +386,14 @@
       },
       {
         "q": "My own cat needs to be fixed. Can you help?",
-        "a": ""
+        "a": "Ok humane and spayxperts for low cost spay and neuter."
       },
       {
         "q": "Can I volunteer or borrow a trap?",
-        "a": ""
+        "a": "We do not have volunteer spots yet but in the near future. And you can borrow a trap if we help trap the cat/cats"
       }
     ]
-  }
+  },
+  "updated_at": "2026-12-21T18:37:01.163961",
+  "updated_by": "SnipitTNR"
 }
