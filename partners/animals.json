@@ -113,11 +113,12 @@
     "spayed_neutered": false,
     "vaccinated": false,
     "house_trained": false,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/barc-pappy-5b9d-1795229390-d5d2b1.jpg",
     "photo_path": "partners/photos/barc-pappy-5b9d-1795229390-d5d2b1.jpg",
     "created_at": "2026-11-21T02:49:50.328633",
-    "updated_at": "2026-12-17T18:48:00.435854"
+    "updated_at": "2026-12-23T20:24:57.543564",
+    "adopted_date": "2026-12-23T20:24:57.543564"
   },
   {
     "id": "BARC-peanut-1bea",
