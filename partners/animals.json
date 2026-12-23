@@ -768,7 +768,7 @@
     "name": "North",
     "species": "Cat",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/north-hst-a-272039",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Domestic Shorthair",
     "sex": "Female",
     "age_category": "Baby",
@@ -776,11 +776,12 @@
     "internal_id": "HST-A-272039",
     "weight_lbs": 4.5,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-north-7874-1797606081-7a52bc.jpg",
     "photo_path": "partners/photos/hst-north-7874-1797606081-7a52bc.jpg",
     "created_at": "2026-12-18T15:01:22.370380",
-    "updated_at": "2026-12-18T15:01:22.370380"
+    "updated_at": "2026-12-23T00:30:51.387654",
+    "adopted_date": "2026-12-23T00:30:51.387654"
   },
   {
     "id": "HST-onyx-10f1",
