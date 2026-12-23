@@ -643,6 +643,27 @@
     "adopted_date": "2026-12-19T03:09:55.545689"
   },
   {
+    "id": "HST-jett-aacf",
+    "name": "Jett",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/jett-hst-a-271809",
+    "breed": "Retriever, Black Labrador/Dachshund",
+    "sex": "Male",
+    "age_category": "Adult",
+    "color": "Black/White",
+    "description": "Hey there — I'm Jett, a 3-year-old black and white retriever mix with a heart as big as my personality! 🐕 I'm neutered and ready to roll into your life with plenty of adventure and affection. I'd love to have cuddles on the couch or go exploring new places together. I'm smart, friendly, and always up for whatever comes next — whether that's a game, a car ride, or just hanging out with my favorite human. Let's start our next adventure together! 💫",
+    "internal_id": "HST-A-271809",
+    "age_years": 3,
+    "weight_lbs": 49.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-jett-aacf-1798044026-646c1f.jpg",
+    "photo_path": "partners/photos/hst-jett-aacf-1798044026-646c1f.jpg",
+    "created_at": "2026-12-23T16:40:28.583660",
+    "updated_at": "2026-12-23T16:40:28.583660"
+  },
+  {
     "id": "HST-jimmy-e1e0",
     "name": "Jimmy",
     "species": "Dog",
