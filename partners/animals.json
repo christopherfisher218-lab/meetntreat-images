@@ -671,7 +671,7 @@
     "name": "Jett",
     "species": "Dog",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/jett-hst-a-271809",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Retriever, Black Labrador/Dachshund",
     "sex": "Male",
     "age_category": "Adult",
@@ -681,11 +681,12 @@
     "age_years": 3,
     "weight_lbs": 49.5,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-jett-aacf-1798044026-646c1f.jpg",
     "photo_path": "partners/photos/hst-jett-aacf-1798044026-646c1f.jpg",
     "created_at": "2026-12-23T16:40:28.583660",
-    "updated_at": "2026-12-23T16:40:28.583660"
+    "updated_at": "2026-12-25T17:01:43.170863",
+    "adopted_date": "2026-12-25T17:01:43.170863"
   },
   {
     "id": "HST-jimmy-e1e0",
