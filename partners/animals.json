@@ -774,7 +774,7 @@
     "name": "Miles",
     "species": "Cat",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/miles-hst-a-272043",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Domestic Shorthair",
     "sex": "Male",
     "age_category": "Young",
@@ -783,11 +783,12 @@
     "age_years": 1,
     "weight_lbs": 8,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-miles-786c-1797606110-51e8cc.jpg",
     "photo_path": "partners/photos/hst-miles-786c-1797606110-51e8cc.jpg",
     "created_at": "2026-12-18T15:01:50.640142",
-    "updated_at": "2026-12-18T15:01:50.640142"
+    "updated_at": "2026-12-25T17:01:46.582835",
+    "adopted_date": "2026-12-25T17:01:46.582835"
   },
   {
     "id": "HST-momma-grace-859f",
