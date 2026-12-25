@@ -855,7 +855,7 @@
     "name": "Roxy",
     "species": "Dog",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/roxy-hst-a-271855",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Boxer/Mixed Breed (Medium)",
     "sex": "Female",
     "age_category": "Baby",
@@ -864,11 +864,12 @@
     "internal_id": "HST-A-271855",
     "weight_lbs": 43,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-roxy-b9b2-1797605940-92c655.jpg",
     "photo_path": "partners/photos/hst-roxy-b9b2-1797605940-92c655.jpg",
     "created_at": "2026-12-18T14:59:00.872947",
-    "updated_at": "2026-12-18T14:59:00.872947"
+    "updated_at": "2026-12-25T17:01:50.279064",
+    "adopted_date": "2026-12-25T17:01:50.279064"
   },
   {
     "id": "HST-sista-hughes-f865",
