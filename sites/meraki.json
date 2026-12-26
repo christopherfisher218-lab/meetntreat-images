@@ -1,0 +1,163 @@
+{
+  "site": "meraki",
+  "title": "Meraki website",
+  "shelter_name": "Meraki Animal Haven Society",
+  "page_url": "https://meetntreat.org/meraki/",
+  "sections": [
+    {
+      "label": "Top of the page",
+      "fields": [
+        {
+          "key": "hero_title",
+          "label": "Headline",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "hero_text",
+          "label": "Intro",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        }
+      ]
+    },
+    {
+      "label": "What We Do",
+      "fields": [
+        {
+          "key": "about_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "about_text",
+          "label": "Text",
+          "type": "textarea",
+          "max": 8000,
+          "help": "Leave a blank line to start a new paragraph."
+        },
+        {
+          "key": "about_quote",
+          "label": "Quote at the end",
+          "type": "text",
+          "max": 200
+        }
+      ]
+    },
+    {
+      "label": "Meet the Dogs",
+      "help": "The dogs themselves come from Petfinder.",
+      "fields": [
+        {
+          "key": "dogs_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "dogs_text",
+          "label": "Text",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        }
+      ]
+    },
+    {
+      "label": "Support the Haven",
+      "help": "To change Venmo, CashApp, PayPal or a link, ask Chris.",
+      "fields": [
+        {
+          "key": "give_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "give_text",
+          "label": "Intro",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        },
+        {
+          "key": "direct_text",
+          "label": "Give Directly",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        },
+        {
+          "key": "wishlist_text",
+          "label": "Wishlist and supplies",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        },
+        {
+          "key": "share_text",
+          "label": "Follow and share",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        }
+      ]
+    },
+    {
+      "label": "Volunteer and foster",
+      "fields": [
+        {
+          "key": "volunteer_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "volunteer_text",
+          "label": "Text",
+          "type": "textarea",
+          "max": 6000,
+          "help": "Leave a blank line to start a new paragraph."
+        }
+      ]
+    },
+    {
+      "label": "Follow Along",
+      "fields": [
+        {
+          "key": "follow_title",
+          "label": "Heading",
+          "type": "text",
+          "max": 80
+        },
+        {
+          "key": "follow_text",
+          "label": "Text",
+          "type": "textarea",
+          "max": 3000,
+          "help": "Leave a blank line to start a new paragraph."
+        }
+      ]
+    }
+  ],
+  "content": {
+    "hero_title": "the soul you put into what you love",
+    "hero_text": "Meraki Animal Haven is a home-based nonprofit animal rescue and haven in Owasso, Oklahoma, built on the belief that every animal deserves more than simply being saved — they deserve to feel safe, loved, understood, and wanted.\n\nWe open our doors to dogs facing euthanasia, those who have been abandoned or neglected, and animals who simply need someone willing to give them the time and chance they haven't been given before.\n\nHere, they are given room to breathe, decompress, learn, trust, and become themselves while we work toward the life waiting beyond the Haven.\n\nBecause Meraki has never been about simply keeping animals alive. It's about putting enough heart and soul into their tomorrow that they finally get the chance to truly live.",
+    "about_title": "What We Do",
+    "about_text": "Sometimes a dog needs someone to say yes before there's time to figure out everything that comes after.\n\nMeraki began small, usually caring for 10–12 dogs at a time. The lower half of our home became the Haven because we kept running into the same problem: dogs needed help right then, and the foster home they needed wasn't always available right then.\n\nSo instead of waiting for somewhere to open, we made somewhere.\n\nLast summer tested that idea in ways we never could have planned. There were 9 a.m. texts on the morning a dog was scheduled for euthanasia, medical cases who needed someone willing to take a chance, puppies with medical needs, and mothers sitting on euthanasia lists with their babies.\n\nAgain and again, the question was whether we could make room. And in less than a month, 36 dogs got a yes.\n\nEven that ambitious leap had a plan behind it. The litters were roughly a month apart, creating a natural rhythm where one group could be finding homes as the next little faces became ready.\n\nThen, within days of Mama Nova and the Supernova litter arriving and bringing parvo to the Haven.\n\nEverything changed.\n\nThe Haven essentially went into lockdown as we fought through not one, but three rounds of parvo. Adoptions for the younger dogs were put on hold. Even when a puppy looked perfectly healthy, we weren't willing to risk sending a potentially exposed dog into someone else's home.\n\nWeeks became months, and the tiny puppies who should have been moving into homes during their easiest adoption window grew into adolescents here instead. By the time we could fully move forward again, the rhythm we had planned was gone.\n\nMore than a year later, many of those dogs are still here. So for now, Meraki is on intake hold while we finish what we started — getting the dogs already inside our doors seen, adopted, and into homes of their own.\n\nAnd we remain home-based for many of the same reasons the Haven began.\n\nA traditional foster network requires more than people willing to open their homes. It requires Meraki to reliably provide food, supplies, veterinary care, and support across every one of those homes. As a small rescue still working to become more visible, we don't yet have the consistent food donations, medical sponsorships, or recurring funding needed to responsibly support a large foster network.\n\nKeeping care centered at the Haven allows the resources we do have to stay focused on the dogs already depending on us. It also keeps their environment, routines, and daily care directly in our hands instead of spreading that care across dozens of homes and variables.\n\nThat doesn't mean fosters can never become part of Meraki's future, it will actually be a huge part along with more properties like the haven. It means we aren't going to promise support to foster families until we know we can reliably provide it along with adoptions happening more often.\n\nWhat began with the lower half of one home becoming somewhere dogs could land has grown into Meraki Animal Haven — a licensed Oklahoma animal shelter and 501(c)(3) nonprofit.\n\nWe're not quite a traditional shelter, and we're not a traditional foster-based rescue.",
+    "about_quote": "We're the Haven that grew in the space between the two.",
+    "dogs_title": "Meet the Dogs",
+    "dogs_text": "Somewhere in the Haven, your dog might already be waiting.\n\nOur adoptable dogs have personalities, histories, quirks, favorite things, and very different ideas about what their perfect forever looks like. Getting to know them is part of what we do — so when you fall for a face, we can help you figure out whether the life you have and the life they need fit together.\n\nBrowse their profiles, get to know the faces currently calling Meraki home, and when someone steals your heart, fill out an application and tell us a little about the home waiting.",
+    "give_title": "Support the Haven",
+    "give_text": "Every day at Meraki takes a village.\n\nFood bowls get filled, laundry keeps spinning, veterinary care gets handled, and supplies disappear almost as quickly as they arrive. Every gift helps cover another piece of daily life at the Haven and puts resources directly behind the dogs who call it home.",
+    "direct_text": "When the Haven needs something, it usually needs it now.\n\nDirect donations are the quickest way to put your gift to work where it's needed most — food, veterinary care, utilities, cleaning supplies, enrichment, and all the everyday expenses that keep the Haven moving.",
+    "wishlist_text": "Sometimes helping looks like a box showing up at the door.\n\nOur biggest recurring needs are the things we go through every single day: Purina dog food, paper towels, regular bath and beach towels, marrow bones and other enrichment toys, peanut butter, and our beloved simple Milk-Bones.\n\nThose little Milk-Bones are practically Haven currency — every trip outside ends with a treat when they come back in, usually at least four times a day even when Oklahoma decides it's approximately the surface of the sun.\n\nOur Amazon Wishlist has many of those everyday essentials, along with other supplies and items that help us keep improving life around the Haven.",
+    "share_text": "Helping Meraki doesn't always cost a thing.\n\nFollowing our journey, sharing an adoptable dog, or simply helping one of our posts reach someone new puts more eyes on the dogs and the Haven behind them. For a small rescue that's still working its way out of the invisible corner of the internet, those shares genuinely matter.\n\nCome follow everyday Haven life, meet the dogs behind the mission, celebrate the wins, laugh at the ridiculousness, and help us reach a few more humans along the way.",
+    "volunteer_title": "Volunteer & Foster",
+    "volunteer_text": "There are more ways to become part of Meraki than adopting or donating.\n\nWe're looking for a small group of regular volunteers who want to become familiar faces around the Haven — ideally people who can spend some time here a few times a week and actually get to know the dogs along the way.\n\nMost days, groups of dogs are outside across our three yards, and sometimes the best help is simply being out there with them. Walk around, toss some toys, hand out cuddles and butt scratches, or help someone practice the basics — keeping four paws closer to the ground when meeting a new friend, getting more comfortable on a leash, and learning the little manners that will follow them into a home of their own.\n\nAnd, because this is a dog Haven, there will always be poop to scoop.\n\nOur usual volunteer window is between 11 a.m. and 6 p.m. That gives us time to get everyone fed, settled, and through the morning routine before volunteers arrive, while still keeping evenings calm as everyone starts winding down for the night.\n\nNot really a dog person? We can still use you.\n\nOur front flower beds and landscaping always need some love. We're working to keep them welcoming to birds, butterflies, and other little wild visitors, so someone who would rather pull weeds, plant flowers, or help outside can absolutely become part of the Village too.\n\nWe're also working toward hosting adoption events right here at the Haven — at least monthly and hopefully as often as weekly. Those will bring even more ways to help, from setup and welcoming visitors to helping our dogs meet potential families.\n\nInterested in fostering someday?\n\nWe're building a list of future foster homes, too. Meraki doesn't currently have the consistent resources needed to support a large foster network the way we believe a rescue should, but that doesn't mean fostering isn't part of our future. As those resources grow, we want to already know the people who would be willing to open their homes when a dog needs somewhere to land.\n\nWhether you've got a few hours each week, a green thumb, a future spot on your couch, or you're one of those rare magical humans who doesn't mind a poop scoop — there's probably a place for you in the Meraki Village.",
+    "follow_title": "Follow Along",
+    "follow_text": "The website tells you what Meraki is. Social media is where you get to actually live a little of it with us.\n\nFollow along for everyday Haven life — dog personalities coming out, ridiculous moments in the yards, adoption updates, projects we're working on, current needs, little victories, and whatever the dogs decide we're doing that day.\n\nSome days it's meaningful. Some days it's absolute nonsense. Usually it's a little of both."
+  }
+}
