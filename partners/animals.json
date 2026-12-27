@@ -569,7 +569,7 @@
     "name": "Charlie",
     "species": "Cat",
     "shelter_name": "Humane Society of Tulsa",
-    "profile_url": "https://www.tulsapets.org/adopt/pets/charlie-hst-a-272042",
+    "profile_url": "https://www.tulsapets.org/adopt",
     "breed": "Domestic Shorthair",
     "sex": "Female",
     "age_category": "Baby",
@@ -577,11 +577,12 @@
     "internal_id": "HST-A-272042",
     "weight_lbs": 5.5,
     "spayed_neutered": true,
-    "status": "active",
+    "status": "adopted",
     "photo_url": "https://images.meetntreat.org/partners/photos/hst-charlie-c932-1798218095-a4ce07.jpg",
     "photo_path": "partners/photos/hst-charlie-c932-1798218095-a4ce07.jpg",
     "created_at": "2026-12-25T17:01:36.021975",
-    "updated_at": "2026-12-25T17:01:36.021975"
+    "updated_at": "2026-12-27T03:05:55.716130",
+    "adopted_date": "2026-12-27T03:05:55.716130"
   },
   {
     "id": "HST-chucky-cf3f",
