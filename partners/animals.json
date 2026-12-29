@@ -976,6 +976,26 @@
     "adopted_date": "2026-12-21T17:35:31.618045"
   },
   {
+    "id": "HST-wiggles-8678",
+    "name": "Wiggles",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/wiggles-hst-a-272057",
+    "breed": "American Shorthair",
+    "sex": "Male",
+    "age_category": "Adult",
+    "color": "Brown / Tabby",
+    "internal_id": "HST-A-272057",
+    "age_years": 4.5,
+    "weight_lbs": 17.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-wiggles-8678-1798574287-79595f.jpg",
+    "photo_path": "partners/photos/hst-wiggles-8678-1798574287-79595f.jpg",
+    "created_at": "2026-12-29T19:58:07.802136",
+    "updated_at": "2026-12-29T19:58:07.802136"
+  },
+  {
     "id": "MEMPHIS-adele-f09d",
     "name": "Adele",
     "species": "Dog",
