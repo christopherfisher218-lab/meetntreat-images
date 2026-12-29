@@ -934,6 +934,26 @@
     "adopted_date": "2026-12-25T17:01:53.647060"
   },
   {
+    "id": "HST-tang-da28",
+    "name": "Tang",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/tang-hst-a-272041",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Senior",
+    "color": "Orange / Tabby",
+    "internal_id": "HST-A-272041",
+    "age_years": 8,
+    "weight_lbs": 7,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-tang-da28-1798574271-52f126.jpg",
+    "photo_path": "partners/photos/hst-tang-da28-1798574271-52f126.jpg",
+    "created_at": "2026-12-29T19:57:54.371280",
+    "updated_at": "2026-12-29T19:57:54.371280"
+  },
+  {
     "id": "HST-tulsa-a9d8",
     "name": "Tulsa",
     "species": "Dog",
