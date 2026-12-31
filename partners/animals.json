@@ -1040,6 +1040,25 @@
     "updated_at": "2026-12-29T19:58:07.802136"
   },
   {
+    "id": "HST-zoe-23b2",
+    "name": "Zoe",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/zoe-hst-a-272055",
+    "breed": "Bernese Mountain Dog/Mixed Breed (Large)",
+    "sex": "Female",
+    "age_category": "Baby",
+    "color": "Brown/White",
+    "internal_id": "HST-A-272055",
+    "weight_lbs": 15,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-zoe-23b2-1798677154-d43a60.jpg",
+    "photo_path": "partners/photos/hst-zoe-23b2-1798677154-d43a60.jpg",
+    "created_at": "2026-12-31T00:32:34.549081",
+    "updated_at": "2026-12-31T00:32:34.549081"
+  },
+  {
     "id": "MEMPHIS-adele-f09d",
     "name": "Adele",
     "species": "Dog",
