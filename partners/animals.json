@@ -733,6 +733,25 @@
     "adopted_date": "2026-12-27T03:05:59.298868"
   },
   {
+    "id": "HST-leo-c837",
+    "name": "Leo",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/leo-hst-a-272053",
+    "breed": "Bernese Mountain Dog/Mixed Breed (Large)",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Brown/White",
+    "internal_id": "HST-A-272053",
+    "weight_lbs": 17,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-leo-c837-1798677140-59a1f1.jpg",
+    "photo_path": "partners/photos/hst-leo-c837-1798677140-59a1f1.jpg",
+    "created_at": "2026-12-31T00:32:20.974177",
+    "updated_at": "2026-12-31T00:32:20.974177"
+  },
+  {
     "id": "HST-manny-4bcf",
     "name": "Manny",
     "species": "Dog",
