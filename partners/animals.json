@@ -663,6 +663,25 @@
     "updated_at": "2026-12-18T14:58:17.190741"
   },
   {
+    "id": "HST-chute-20e0",
+    "name": "Chute",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/chute-hst-a-272077",
+    "breed": "Domestic Shorthair",
+    "sex": "Male",
+    "age_category": "Baby",
+    "color": "Brown/Blonde / Tabby",
+    "internal_id": "HST-A-272077",
+    "weight_lbs": 11,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-chute-20e0-1798809903-91d406.jpg",
+    "photo_path": "partners/photos/hst-chute-20e0-1798809903-91d406.jpg",
+    "created_at": "2027-01-01T13:25:03.480240",
+    "updated_at": "2027-01-01T13:25:03.480240"
+  },
+  {
     "id": "HST-eggnog-d5d6",
     "name": "Eggnog",
     "species": "Cat",
