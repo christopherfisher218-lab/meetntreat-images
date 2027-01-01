@@ -936,6 +936,26 @@
     "adopted_date": "2026-12-23T00:30:55.402366"
   },
   {
+    "id": "HST-snow-ecc3",
+    "name": "Snow",
+    "species": "Dog",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/snow-hst-a-272058",
+    "breed": "Poodle, Standard",
+    "sex": "Male",
+    "age_category": "Young",
+    "color": "White",
+    "internal_id": "HST-A-272058",
+    "age_years": 2,
+    "weight_lbs": 50,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-snow-ecc3-1798809837-7dbc4c.jpg",
+    "photo_path": "partners/photos/hst-snow-ecc3-1798809837-7dbc4c.jpg",
+    "created_at": "2027-01-01T13:23:58.201646",
+    "updated_at": "2027-01-01T13:23:58.201646"
+  },
+  {
     "id": "HST-solstice-822e",
     "name": "Solstice",
     "species": "Cat",
