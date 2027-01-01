@@ -624,6 +624,26 @@
     "updated_at": "2026-12-18T14:58:17.190741"
   },
   {
+    "id": "HST-eggnog-d5d6",
+    "name": "Eggnog",
+    "species": "Cat",
+    "shelter_name": "Humane Society of Tulsa",
+    "profile_url": "https://www.tulsapets.org/adopt/pets/eggnog-hst-a-272074",
+    "breed": "Domestic Shorthair",
+    "sex": "Female",
+    "age_category": "Young",
+    "color": "Brown/White / Tabby",
+    "internal_id": "HST-A-272074",
+    "age_years": 2,
+    "weight_lbs": 7.5,
+    "spayed_neutered": true,
+    "status": "active",
+    "photo_url": "https://images.meetntreat.org/partners/photos/hst-eggnog-d5d6-1798809863-d5c068.jpg",
+    "photo_path": "partners/photos/hst-eggnog-d5d6-1798809863-d5c068.jpg",
+    "created_at": "2027-01-01T13:24:24.091972",
+    "updated_at": "2027-01-01T13:24:24.091972"
+  },
+  {
     "id": "HST-feta-ec89",
     "name": "Feta",
     "species": "Dog",
